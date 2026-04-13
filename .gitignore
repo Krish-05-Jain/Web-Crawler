@@ -1,0 +1,19 @@
+# HTML files
+.html
+html_files/
+
+# VS Code 
+.vscode/
+
+# Node modules
+node_modules/
+
+# Logs
+logs/
+
+# Virtual environments
+venv/
+.venv/
+
+Python Cache
+__pycache__/
