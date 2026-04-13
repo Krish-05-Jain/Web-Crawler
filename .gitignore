@@ -15,5 +15,5 @@ logs/
 venv/
 .venv/
 
-Python Cache
+#Python Cache
 __pycache__/
